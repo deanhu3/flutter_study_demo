@@ -11,3 +11,26 @@ GeneratedPluginRegistrant.java
 key.properties
 **/*.keystore
 **/*.jks
+
+# Flutter/Dart 相关（如果你有 Flutter 模块）
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+
+# Android 自动生成
+*.iml
+.gradle
+.idea
+*.apk
+*.ap_
+app/release/
+app/build/
+build/
+captures/
+output.json
+
+# 系统文件
+.DS_Store
